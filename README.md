@@ -1,6 +1,6 @@
 <div align="center">
 
-# ⛳ 대정골프엔지니어링(주)
+# ⛳ 대정골프엔지니어링
 
 **Daejeong Golf Engineering Co., Ltd.**
 
